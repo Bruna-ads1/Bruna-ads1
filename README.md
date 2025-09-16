@@ -1,16 +1,25 @@
-## Hi there 👋
+# 👋 Olá, eu sou a Bruna!  
 
-<!--
-**Bruna-ads1/Bruna-ads1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de **Análise e Desenvolvimento de Sistemas** (1º período)  
+🐍 Aprendendo **Python** e **Lógica de Programação**  
+💻 Interessada em **Frontend** e **Inteligência Artificial**  
+🚀 Em busca do meu primeiro estágio na área de tecnologia! 
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologias que estou aprendendo  
+- **Python**  
+- **Git & GitHub**  
+- **HTML, CSS e JavaScript**  
+- Fundamentos de **Banco de Dados**  
+
+---
+
+## 📈 GitHub Stats  
+![Bruna GitHub stats](https://github-readme-stats.vercel.app/api?username=Bruna-ads1&show_icons=true&theme=radical)  
+
+---
+
+## 📌 Como me encontrar  
+🔗 [LinkedIn](https://www.linkedin.com) *www.linkedin.com/in/bruna-duarte-ferreira-32b736263*  
+📧 **bruna.rj1@outlook.com.br**  
